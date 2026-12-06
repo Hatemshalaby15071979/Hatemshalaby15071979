@@ -131,3 +131,31 @@ Left undone: nothing failing.
 
 Sensitive: `git push origin master` (owner's instruction, 2026-11-27). No force push, no history
 rewrite, no secrets.
+
+## [2026-12-07 00:55 EET] — CodeBuddy, owner-directed portfolio sync
+
+STATUS: SIGN-IN
+
+Task: Owner instruction (2026-12-07 chat): make the public profile reflect the newly public Helix-CX repository, and keep the README, badge and index in sync.
+
+Touched (planned): `README.md` (Helix-CX row + `projects` badge 15→16); `index.html` (Helix-CX card in Selected projects); `AGENTS.md` (this entry and the sign-out).
+
+Why: Helix-CX is public and is the flagship contact-centre product, but the portfolio table and badge still said 15 projects and did not mention it.
+
+Verification: Planned — table rows and badge agree (16); `python3 scripts/check_root_docs.py` still passes; `index.html` mirrors the README.
+
+Sensitive: `git push origin master` (owner's instruction, 2026-12-07). No force push, no history rewrite, no secrets.
+
+## [2026-12-07 01:00 EET] — CodeBuddy, owner-directed portfolio sync
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Same as the 00:55 sign-in. Done.
+
+Touched: `README.md`; `index.html`; `AGENTS.md` (sign-in back-fill and this sign-out). No code, no shared action, no history rewrite.
+
+Verification: `python3 scripts/check_root_docs.py` → pass; `python3 scripts/check_root_docs.py --self-test` → 7/7; table now has 16 project rows and the badge reads 16; `index.html` carries the same Helix-CX entry. CI on the push is the clean-runner record.
+
+Left undone: nothing failing.
+
+Sensitive: `git push origin master` (owner's instruction, 2026-12-07). No force push, no history rewrite, no secrets.

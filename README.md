@@ -17,7 +17,7 @@
 
 **Governed, offline-first, explainable AI tooling for contact-centre and back-office operations.**
 
-![projects](https://img.shields.io/badge/projects-15-blue)
+![projects](https://img.shields.io/badge/projects-16-blue)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 
 </div>
@@ -40,6 +40,7 @@ I build tools that answer operational questions with **evidence, not adjectives*
 
 | Project | Purpose | Status | Repo |
 |---|---|---|---|
+| **Helix-CX** | Bilingual Arabic/English contact-centre copilot: cited answers from your own procedures, human approval for consequential actions, tenants isolated in PostgreSQL | v0.1.0-rc2, CI green (1,169 passed / 11 skipped); production NO-GO (N12) | [Hatemshalaby15071979/Helix-CX](https://github.com/Hatemshalaby15071979/Helix-CX) |
 | **Helix-Codex** (Helix-Prime) | Governed local-first operations core: six engines, nine AI roles, fail-closed gate by design | Simulated production, production gates red by design | [Hatemshalaby15071979/Helix-Codex](https://github.com/Hatemshalaby15071979/Helix-Codex) |
 | **Sign-off** | Signed, offline evidence packs answering how AI touched a customer's records | v0.1.0, locally verified (not shipment-ready) | [Hatemshalaby15071979/Sign-off](https://github.com/Hatemshalaby15071979/Sign-off) |
 | **Assay** | Offline sheet checks with a hash-chained report pack and a named human for every judgement call | 0.4.0, pre-release candidate | [Hatemshalaby15071979/Assay](https://github.com/Hatemshalaby15071979/Assay) |
