@@ -28,6 +28,35 @@
 **Portfolio — the front door to Hatem Shalaby's governed, offline-first AI tooling.** Every repository on this account carries the same operating principles: evidence before claims, offline by default, a human always in the loop, and honesty about limits. No product release is published from this repository itself.
 <!-- docs-sync:end -->
 
+## Featured systems
+
+Four systems, each with a specific operational job. Every number below was verified as of 2026-12-07 and links to its evidence; anything that could not be re-run here is labelled.
+
+[![Helix-CX CI](https://github.com/Hatemshalaby15071979/Helix-CX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hatemshalaby15071979/Helix-CX/actions/workflows/ci.yml)
+[![live-support-assistant CI](https://github.com/Hatemshalaby15071979/live-support-assistant/actions/workflows/ci.yml/badge.svg?branch=prog/main)](https://github.com/Hatemshalaby15071979/live-support-assistant/actions/workflows/ci.yml)
+[![n8n-production-starter CI](https://github.com/Hatemshalaby15071979/n8n-production-starter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hatemshalaby15071979/n8n-production-starter/actions/workflows/ci.yml)
+[![Helix-Codex CI](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/ci.yml/badge.svg?branch=release/simulated-production-2026-11)](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/ci.yml)
+
+**Helix-CX status:** Engineering release candidate with a documented production gate process; self-assessed; NOT deployed; independent sign-offs open. ([detail](#portfolio-status-and-open-gates))
+
+| System | Operational problem addressed | Verification (as of 2026-12-07) | Repo |
+|---|---|---|---|
+| **Helix-CX** | Bilingual Arabic/English contact-centre copilot: cited answers from the tenant's own procedures, a human approval for consequential actions, and tenants isolated in PostgreSQL. | Python; LangGraph + pgvector retrieval, HMAC-signed PostgreSQL RLS, and a durable approval outbox (transactional `resume_dispatch`). Status: Engineering release candidate with a documented production gate process; self-assessed; NOT deployed; independent sign-offs open. CI `ci.yml` green on `617ea4b` (run `47864339192`, 2026-12-07). | [Helix-CX](https://github.com/Hatemshalaby15071979/Helix-CX) |
+| **LIVE Support Assistant** | Helps agents follow SOPs under handle-time pressure; a confidence gate escalates to a human when no answer is decisively better than the runner-up. | Local RAG prototype (TypeScript); CI `ci.yml` green on `96fc1405` (2026-11-27). The README publishes no static test count (it states the gate has 10 verification checks); the full JS suite was not re-run here. In the author-written 8-row "must refuse" set, **0 of 8** rows were auto-answered on simulated tenants; **6 of 52** out-of-scope questions and **1** deployed-path unsafe answer (an edge case logged in `docs/EVIDENCE.md`) are also recorded, so this is "safety-first by design", not "safe". | [live-support-assistant](https://github.com/Hatemshalaby15071979/live-support-assistant) |
+| **n8n Production Starter** | Self-hosted n8n with hardened containers and a backup/restore path that is proven, not assumed. | Shell; CI `ci.yml` green on `834dc10f` (2026-11-27), including the backup/restore drill. The same `tests/roundtrip.sh` (dump → destroy → restore → compare) re-ran **PASS** here on 2026-12-07. Health is a local `make healthz` against `127.0.0.1:5678`; there is no hosted URL. | [n8n-production-starter](https://github.com/Hatemshalaby15071979/n8n-production-starter) |
+| **Helix Prime** (WFM & Governance Core) | Deterministic Erlang C staffing, real-time adherence, CX risk scoring and deny-by-default RBAC behind one gated surface. | Python; **2,107** tests collected here on Python 3.12.15 (2026-12-07). The full suite did not complete here, so the passing count is as reported in the repo README (**2,107 passed**) and by CI `ci.yml`, green on `f012c4a1` (2026-11-27). Deny-by-default is covered by named tests `test_deny_by_default` and `test_deny_by_default_authorization`; Erlang C determinism by `test_same_inputs_produce_identical_semantic_metrics`. | [Helix-Codex](https://github.com/Hatemshalaby15071979/Helix-Codex) |
+
+### Portfolio status and open gates
+
+<details>
+<summary>Show status and open gates</summary>
+
+- **Helix-CX:** engineering release candidate `v0.1.0-rc2`; CI green; production **NO-GO** — N12 (login fails under the least-privilege `helix_runtime` role, and CI only exercises the superuser role) plus owner and independent gates remain open. Self-assessed, not independently signed.
+- **Helix-Codex (Helix Prime):** simulated-production classification on synthetic data; nine production-only gates remain red by design (signed evidence, certified isolation, external security/privacy review, deployment/DR evidence, named operations ownership).
+- **Portfolio-wide:** synthetic fixtures are labelled; production gates stay red until external evidence (signed packs, certified isolation, external audit, legal/privacy review) is supplied. No product release is published from this repository.
+
+</details>
+
 ## About
 
 **Hatem Shalaby** — Contact Centre Operations and AI Implementation Lead, focused on WFM and CX transformation.
@@ -37,6 +66,9 @@ I build tools that answer operational questions with **evidence, not adjectives*
 > Code is open. Data stays with you. A human is always in charge.
 
 ## Portfolio
+
+<details>
+<summary><strong>Full portfolio (16 repositories)</strong></summary>
 
 | Project | Purpose | Status | Repo |
 |---|---|---|---|
@@ -56,6 +88,8 @@ I build tools that answer operational questions with **evidence, not adjectives*
 | **Helix-Solutions** | The master website and brand hub — canonical logo, films, and public index | Live on GitHub Pages | [Hatemshalaby15071979/Helix-Solutions](https://github.com/Hatemshalaby15071979/Helix-Solutions) |
 | **n8n-production-starter** | Hardened self-hosted n8n + PostgreSQL + optional local model, with backups proven by restore | Working locally; external TLS/tunnel and scan evidence outstanding | [Hatemshalaby15071979/n8n-production-starter](https://github.com/Hatemshalaby15071979/n8n-production-starter) |
 | **Helix-Matrix** | Standalone day-OS reference matrix mapping floor symptoms to governed systems, with a 24-lesson path | v1.0.0, loopback-only, 28 tests | [Hatemshalaby15071979/Helix-Matrix](https://github.com/Hatemshalaby15071979/Helix-Matrix) |
+
+</details>
 
 ## Design philosophy
 
