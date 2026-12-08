@@ -4,6 +4,8 @@
 
 # Hatem Shalaby — Portfolio
 
+*by Helix Solutions*
+
 <!-- badges:start -->
 
 ![contact](https://img.shields.io/badge/email-hatemismail2011@gmail.com-blue)

@@ -159,3 +159,15 @@ Verification: `python3 scripts/check_root_docs.py` → pass; `python3 scripts/ch
 Left undone: nothing failing.
 
 Sensitive: `git push origin master` (owner's instruction, 2026-12-07). No force push, no history rewrite, no secrets.
+
+## [2026-12-09 00:35 EET] — Seaglass Alpha Free
+Task: Workspace-wide canonical README brand alignment; add missing `*by Helix Solutions*`
+line in README masthead; record checkpoint.
+Touched: `README.md`; `AGENTS.md`. No other content, no shared action, no docs-sync change.
+Why: canonical `Repos_Readmes/governance-canonical/README-STYLE.md`; logo already canonical;
+no conflicting project-specific invariant; preserve pre-existing work.
+Verification: run `python3 scripts/check_root_docs.py` + `--self-test`; `git diff --check`;
+readme-sync remote-default verify; `git status`; inspect diff. Commit + plain `git push
+origin master`; no force push/rewrite/secrets.
+Left undone: full house-section + logo/brand scan has remaining P3 conflicts in other repos;
+this change only adds masthead `by Helix Solutions`.
