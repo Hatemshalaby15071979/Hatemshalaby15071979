@@ -8,13 +8,16 @@
 
 <!-- badges:start -->
 
-![contact](https://img.shields.io/badge/email-hatemismail2011@gmail.com-blue)
-![linkedin](https://img.shields.io/badge/LinkedIn-Hatem%20Shalaby-0077b5)
-![location](https://img.shields.io/badge/location-Egypt-green)
+[![CI](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/actions/workflows/Push%20on%20master/badge.svg)](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Hatemshalaby15071979)](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/commits/master)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Customer Operations & AI Automation Lead | 28 Years Ops (TikTok LIVE, TTEC, Uber, Vodafone UK) | Python, FastAPI, n8n, Local RAG & WFM | Building Guardrailed, Human-in-the-Loop Support Systems*
+*Measured 2026-12-10 — CI **success**; head `9a916d9` (2026-12-09); Python.*
 
-
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
 <!-- badges:end -->
 
 **Governed, offline-first, explainable AI tooling for contact-centre and back-office operations.**
