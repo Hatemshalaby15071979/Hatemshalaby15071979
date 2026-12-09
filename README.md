@@ -12,8 +12,8 @@
 ![linkedin](https://img.shields.io/badge/LinkedIn-Hatem%20Shalaby-0077b5)
 ![location](https://img.shields.io/badge/location-Egypt-green)
 
-*AI Systems Architect | Operations Transformation Leader | Builder of Governed AI Systems,*
-*AI Systems Architect who combines operational leadership, software architecture, learning systems, and AI into complete business solutions*
+*Customer Operations & AI Automation Lead | 28 Years Ops (TikTok LIVE, TTEC, Uber, Vodafone UK) | Python, FastAPI, n8n, Local RAG & WFM | Building Guardrailed, Human-in-the-Loop Support Systems*
+
 
 <!-- badges:end -->
 
