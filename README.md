@@ -6,9 +6,17 @@
 
 *by Helix Solutions*
 
+**Governed, offline-first, explainable AI tooling for contact-centre and back-office operations.**
+
+![projects](https://img.shields.io/badge/projects-16-blue)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+
+</div>
+
+
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/actions)
+[![CI](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Hatemshalaby15071979)](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979/commits/master)
 ![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
@@ -19,13 +27,6 @@
      number decays silently. Run the suite for a current figure;
      the CI badge above is the live status. -->
 <!-- badges:end -->
-
-**Governed, offline-first, explainable AI tooling for contact-centre and back-office operations.**
-
-![projects](https://img.shields.io/badge/projects-16-blue)
-![licence](https://img.shields.io/badge/licence-MIT-blue)
-
-</div>
 
 ## Status
 
